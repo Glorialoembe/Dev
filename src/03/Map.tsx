@@ -4,9 +4,11 @@ export default function Map() {
 
     const chiffres = [1, 2, 3, 4, 5]
 
-    const elements = chiffres.map(function(e, index){
+    const elements = chiffres.map(function(e){
             return e * 2
     })
+
+
 
     return(
 
